@@ -170,10 +170,20 @@ Here is an example of a star system from the config:
               "max": 6
             }
           ],
-          "moons": []
+          "moons": [
+            {
+              "distance": 46.0,
+              "speed": 0.025,
+              "angle": 45.0,
+              "size": 3,
+              "color": "D8D8D8"
+            }
+          ]
         }
       ],
-      "asteroidBelts": []
+      "asteroidBelts": [
+         340.0
+      ]
     }
 ```
 
